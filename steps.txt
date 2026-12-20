@@ -1,0 +1,18 @@
+Yes. Your mid term guide covers exactly that 20 to 25% and splits it into 11 steps:
+
+1. Repository and project skeleton
+2. Docker and MongoDB setup
+3. Final requirements and use cases
+4. Database design (ERD)
+5. Login module with roles (Hazrat)
+6. Worker profiles and categories (Basit)
+7. Admin approval and customer search (Sajid)
+8. Basic booking request, optional
+9. Class and sequence diagrams
+10. Basic tests
+11. Report, slides and demo rehearsal
+
+Steps 12 onward are for after mid term. 
+A first version of steps 1 to 7 and 9 to 11 is already done. 
+If you'd rather build it yourselves, 
+we can start at step 1 together, using the finished code as a reference.

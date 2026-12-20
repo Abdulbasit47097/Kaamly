@@ -1,0 +1,8 @@
+To run it on Windows:
+
+Install Docker Desktop.
+In that folder, copy backend\.env.example to backend\.env and change JWT_SECRET to any long random text.
+Run docker compose up --build.
+The first time only, also run docker compose exec backend npm run seed to load the admin account, 
+categories and sample workers.
+Open http://localhost:5173.
